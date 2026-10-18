@@ -1,0 +1,14 @@
+C:\Users\s37400\Desktop\Zadania\ZgadnijLiczbe\bin\Debug\net10.0\ZgadnijLiczbe.exe
+C:\Users\s37400\Desktop\Zadania\ZgadnijLiczbe\bin\Debug\net10.0\ZgadnijLiczbe.deps.json
+C:\Users\s37400\Desktop\Zadania\ZgadnijLiczbe\bin\Debug\net10.0\ZgadnijLiczbe.runtimeconfig.json
+C:\Users\s37400\Desktop\Zadania\ZgadnijLiczbe\bin\Debug\net10.0\ZgadnijLiczbe.dll
+C:\Users\s37400\Desktop\Zadania\ZgadnijLiczbe\bin\Debug\net10.0\ZgadnijLiczbe.pdb
+C:\Users\s37400\Desktop\Zadania\ZgadnijLiczbe\obj\Debug\net10.0\ZgadnijLiczbe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\s37400\Desktop\Zadania\ZgadnijLiczbe\obj\Debug\net10.0\ZgadnijLiczbe.AssemblyInfoInputs.cache
+C:\Users\s37400\Desktop\Zadania\ZgadnijLiczbe\obj\Debug\net10.0\ZgadnijLiczbe.AssemblyInfo.cs
+C:\Users\s37400\Desktop\Zadania\ZgadnijLiczbe\obj\Debug\net10.0\ZgadnijLiczbe.csproj.CoreCompileInputs.cache
+C:\Users\s37400\Desktop\Zadania\ZgadnijLiczbe\obj\Debug\net10.0\ZgadnijLiczbe.dll
+C:\Users\s37400\Desktop\Zadania\ZgadnijLiczbe\obj\Debug\net10.0\refint\ZgadnijLiczbe.dll
+C:\Users\s37400\Desktop\Zadania\ZgadnijLiczbe\obj\Debug\net10.0\ZgadnijLiczbe.pdb
+C:\Users\s37400\Desktop\Zadania\ZgadnijLiczbe\obj\Debug\net10.0\ZgadnijLiczbe.genruntimeconfig.cache
+C:\Users\s37400\Desktop\Zadania\ZgadnijLiczbe\obj\Debug\net10.0\ref\ZgadnijLiczbe.dll
